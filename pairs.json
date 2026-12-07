@@ -1,0 +1,8 @@
+[
+  {"pair_id": "singh-pair1", "paper_a": {"arxiv": "2206.07682", "label": "Wei et al. 2022, Emergent Abilities of Large Language Models"},
+   "paper_b": {"arxiv": "2304.15004", "label": "Schaeffer et al. 2023, Are Emergent Abilities of LLMs a Mirage?"}},
+  {"pair_id": "singh-pair2", "paper_a": {"arxiv": "2203.02155", "label": "Ouyang et al. 2022, Training language models to follow instructions with human feedback"},
+   "paper_b": {"arxiv": "2310.13548", "label": "Sharma et al. 2023, Towards Understanding Sycophancy in Language Models"}},
+  {"pair_id": "singh-pair3", "paper_a": {"arxiv": "2305.17493", "label": "Shumailov et al., AI models collapse when trained on recursively generated data (arXiv version of the Nature paper)"},
+   "paper_b": {"arxiv": "2410.16713", "label": "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World"}}
+]
