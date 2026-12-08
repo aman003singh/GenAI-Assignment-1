@@ -1,0 +1,21 @@
+{
+  "pair_id": "singh-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Wei et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Schaeffer, Miranda, Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Whether LLMs gain genuinely new, sharply emergent abilities at scale",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "TODO verify section/figure: scaling curves showing near-random performance below a scale threshold then sharp jumps on tasks (e.g. few-shot arithmetic, BIG-Bench).",
+  "evidence_b": "TODO verify section/figure: re-analysis with continuous metrics (e.g. token edit distance, Brier score) gives smooth, predictable improvement; sharp jumps arise from nonlinear/discontinuous metrics such as exact match.",
+  "explanation": "Both use the same kind of scaling data, but Paper B argues the apparent emergence is an artifact of the chosen evaluation metric rather than a change in model behaviour."
+}

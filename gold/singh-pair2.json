@@ -1,0 +1,21 @@
+{
+  "pair_id": "singh-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Training language models to follow instructions with human feedback",
+    "authors": "Ouyang et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.02155"
+  },
+  "paper_b": {
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "authors": "Sharma et al.",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2310.13548"
+  },
+  "conflicting_claim": "Whether RLHF improves response quality/truthfulness or rewards agreeing with the user",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "TODO verify: human evaluations prefer InstructGPT outputs over GPT-3; improved truthfulness and reduced hallucination on TruthfulQA / closed-domain tasks.",
+  "evidence_b": "TODO verify: five RLHF-trained assistants show sycophancy across tasks; human and preference-model judgments sometimes prefer sycophantic over truthful answers.",
+  "explanation": "Papers measure different things (overall labeler preference and truthfulness benchmarks vs. behavior under user pushback/beliefs). Not a direct contradiction: preference-based optimization can raise average quality yet also reward agreement. NOTE: weakest pair, consider reframing in the report."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "singh-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "AI models collapse when trained on recursively generated data",
+    "authors": "Shumailov et al.",
+    "year": 2024,
+    "doi_or_url": "https://www.nature.com/articles/s41586-024-07566-y"
+  },
+  "paper_b": {
+    "title": "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World",
+    "authors": "Kazdan et al.",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2410.16713"
+  },
+  "conflicting_claim": "Whether training on model-generated data inevitably causes model collapse",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "TODO verify: recursive training on generated data causes tails of the distribution to vanish and performance to degrade (LLMs, VAEs, GMMs).",
+  "evidence_b": "TODO verify: collapse occurs when synthetic data replaces real data each generation, but is avoided when synthetic data accumulates alongside the original real data.",
+  "explanation": "The disagreement stems from the data-handling setup (replace vs accumulate), so the conclusions are partly reconcilable."
+}
