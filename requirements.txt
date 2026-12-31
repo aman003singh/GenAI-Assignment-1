@@ -1,2 +1,5 @@
 groq>=0.11
 requests
+pdfplumber
+chromadb
+sentence-transformers

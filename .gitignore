@@ -1,0 +1,6 @@
+
+.venv/
+chroma/
+papers/
+__pycache__/
+*.zip
